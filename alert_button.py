@@ -1,9 +1,11 @@
+import os
 import time
+import requests
 import RPi.GPIO as GPIO
+from dotenv import load_dotenv
+
 GPIO.setmode(GPIO.BOARD)
 GPIO.setup(7, GPIO.IN, pull_up_down=GPIO.PUD_DOWN)
-import request
-from dotenv import load_dotenv
 
 load_dotenv()
 BOT_TOKEN = os.getenv("BOT_TOKEN")
